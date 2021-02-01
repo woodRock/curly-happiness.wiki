@@ -30,7 +30,7 @@ class Solution:
     	pairs = combinations(a,2)
         sums = map(sum, pairs)
         valid = list(filter(lambda x: sum(x) > 0, sums))
-        return max(valid)
+        return len(valid)
 ```
 
 However, this solution does not meet the time constraints for the competition. Our answer must have a complexity of `O(N * Log(N))`. This simple approach we have devised may be easy on the eyes, but it is not efficient computationally. We must optimize our code, to meet the competition requirements.
