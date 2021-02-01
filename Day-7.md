@@ -47,7 +47,7 @@ class Solution:
     	s = 0
     	a.sort()
     	while p<q:
-	        if (a[p]+a[q]>0):
+	    if (a[p]+a[q]>0):
     	        s += q-p
     	        q -= 1
     	    else:
