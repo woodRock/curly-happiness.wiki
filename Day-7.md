@@ -33,11 +33,11 @@ class Solution:
         return max(valid)
 ```
 
-Instead, we need to generate an answer that works in one pass `O(N * Log(N))`. So we must optimize our solution.
+However, this solution does not meet the time constraints for the competition. Our answer must have a complexity of `O(N * Log(N))`. This simple approach we have devised may be easy on the eyes, but it is not efficient computationally. We must optimize our code, to meet the competition requirements.
 
-## Code
+## Optimized Solution
 
-Here we have an approach that completes its execution within the time constraints.
+Here we have an approach that completes its execution within the time constraints. 
 
 ```Python
 class Solution:
@@ -47,7 +47,7 @@ class Solution:
     	s = 0
     	a.sort()
     	while p<q:
-	    if (a[p]+a[q]>0):
+	        if (a[p]+a[q]>0):
     	        s += q-p
     	        q -= 1
     	    else:
@@ -55,4 +55,14 @@ class Solution:
         return s
 ```
 
-This solution starts by sorting the array. This is so the smallest numbers come first. We check if the first `p` and last `q` numbers of the sorted array make a pair whose sum is greater than zero. If they do, then all the proceeding pairs, i.e., (_a_,_q_-1), (_a_,_q_-2), etc ..., must also be valid, since `q` is the largest. In this scenario, we add `q-p` to our sum and decrease `q` by one. In the scenario that `p+q` is not greater than zero, we increase `p` by one and perform the same operation again.
+This solution starts by sorting the array. This is so the smallest numbers come first. This is an important step so that we can evaluate our solution in one pass, without having to backtrack.
+
+When working out the number of valid pairs, we consider the two indexes `p` and `q`. `p` represents the index of the lowest number.`q` is the index of the highest number. Computers start counting at 0, so this is the length of the array minus one `len(a) - 1`, to avoid index out of bounds errors.
+
+We check if the first `p` and last `q` numbers of the sorted array make a pair whose sum `p+q` is greater than zero. 
+
+If they do, then all the proceeding pairs, i.e., (_a_+1,_q_), (_a_+2,_q_), etc ..., must also be valid, since `q` is the largest. In this scenario, we add `q-p` to our sum and decrease `q` by one. The new value of `q` is not as large as the previous, so it is possible that not all the same pairs sum to greater than zero.
+
+In the scenario that `p+q` is not greater than zero, we increase `p` by one. The previous value for `p` was too low to make any valid pairs. No valid pairs were made, so we do not increase the counter. The next value of `p` is higher, so it likely it could make more pairs than its predecessor.
+
+The value `s` is increased by the number of valid pairs each iteration. After the loop has completed, it represents the number of valid pairs. This operation is performed in `0(n)` time complexity, as each iteration the range being considered is made closer (i.e., either the `q` is decreased, or the `p` is increased).
