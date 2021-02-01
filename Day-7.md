@@ -55,4 +55,4 @@ class Solution:
         return s
 ```
 
-This solution starts by sorting the array. This is so the smallest numbers come first. We check if the first `p` and last `q` numbers of the sorted array make a pair whose sum is greater than zero. If they do, then all the proceeding pairs, i.e., (_a_,_q_-1), (_a_,_q_-2), etc ..., must also be valid, since `q` is the largest. In this scenario, we add `q-p` to our sum and decrease `p` by one. In the scenario that `p+q` is not greater than zero, we increase `p` by one and perform the same operation again.
+This solution starts by sorting the array. This is so the smallest numbers come first. We check if the first `p` and last `q` numbers of the sorted array make a pair whose sum is greater than zero. If they do, then all the proceeding pairs, i.e., (_a_,_q_-1), (_a_,_q_-2), etc ..., must also be valid, since `q` is the largest. In this scenario, we add `q-p` to our sum and decrease `q` by one. In the scenario that `p+q` is not greater than zero, we increase `p` by one and perform the same operation again.
