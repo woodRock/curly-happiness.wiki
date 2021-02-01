@@ -1,5 +1,8 @@
 # 30 Days of Code
 
+## Write ups
+- [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-7)
+
 ## Overview
 
 Committing to a new habit can be tough, especially when you are just starting out. We’ve got for you the ‘30 days of Code’ challenge wherein you will be given a new coding problem every day at 12:00 AM IST and you have only 24 hours to submit your answers. The 30-day-challenge comprises of 21 different DSA topics and the cumulative scores of all the days shall determine your score.
@@ -9,6 +12,3 @@ Brownie points: After submitting your answer, take the screenshot of the submiss
 More correct answers you get, more chances of you being on the top of the leaderboard! Don’t miss out on the 1st challenge which will be uploaded on 26th January, 12:01 AM IST.
 
 N.B. I missed the first 3 days, due to not knowing about the competition. Started keeping track of my code and questions on Day 7 when I realized they each disappear after 48 hours
-
-## Write ups
-- [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-7)
