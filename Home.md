@@ -1,7 +1,7 @@
 # 30 Days of Code
 
 ## Write ups
-- [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-7)
+- [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-7) - Valid Pairs
 
 ## Overview
 
