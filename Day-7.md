@@ -61,7 +61,7 @@ When working out the number of valid pairs, we consider the two indexes `p` and 
 
 We check if the first `p` and last `q` numbers of the sorted array make a pair whose sum `p+q` is greater than zero. 
 
-If they do, then all the proceeding pairs, i.e., (_a_+1,_q_), (_a_+2,_q_), etc ..., must also be valid, since `q` is the largest. In this scenario, we add `q-p` to our sum and decrease `q` by one. The new value of `q` is not as large as the previous, so it is possible that not all the same pairs sum to greater than zero.
+If they do, then all the proceeding pairs, i.e., (_a_+1,_q_), (_a_+2,_q_), etc ..., must also be valid, since they are larger than `a`. In this scenario, we add `q-p` to our sum and decrease `q` by one. The new value of `q` is not as large as the previous, so it is possible that not all the same pairs sum to greater than zero.
 
 In the scenario that `p+q` is not greater than zero, we increase `p` by one. The previous value for `p` was too low to make any valid pairs. No valid pairs were made, so we do not increase the counter. The next value of `p` is higher, so it likely it could make more pairs than its predecessor.
 
