@@ -64,7 +64,7 @@ This solution does not meet the time complexity `O(N)` for the question. Our sol
 
 Here we propose a solution that fits the `O(N)` time complexity. The solution is similar in form to the [previous](https://github.com/woodRock/curly-happiness/wiki/Day-7) days.
 
-```
+```Python
 class Solution:
     def maxCandy(self, height, n): 
         if n < 3:
