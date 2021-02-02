@@ -83,7 +83,7 @@ class Solution:
         return m
 ```
 
-If there are only two books or less. It is not possible to build a dam, since they are either adjacent to each other. Or, we only have one book. Both of these scenarios are invalid conditions for a candy dam.
+If there are only two books or less. It is not possible to build a dam. They are either adjacent to each other. Or, we only have one book. Both of these scenarios are invalid conditions for a candy dam.
 
 We use to pointers `p` and `q`. `p` starts from the first height and moves forward, to the right. `q` is the final height and moves backwards, to the left. We perform the same area calculation as before. The minimum of the heights, multiplied by their distance subtracted by 1. 
 
