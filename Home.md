@@ -2,6 +2,7 @@
 
 ## Write ups
 - [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-7) - Valid Pairs
+- [Day 8](https://github.com/woodRock/curly-happiness/wiki/Day-8) - Candy Dam
 
 ## Overview
 
