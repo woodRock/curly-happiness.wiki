@@ -1,4 +1,6 @@
-# Day 7
+# Valid Pair Sum
+
+This article describes the question from Day 7 of the [30 Days of Code](https://practice.geeksforgeeks.org/courses/30-days-of-code) competition hosted by [Geeks for Geeks](https://www.geeksforgeeks.org/).
 
 ## Question
 
@@ -21,7 +23,7 @@ Constraints: 1 ≤ N ≤ 105 -104 ≤ a[i] ≤ 104
 
 ## Simple Solution
 
-A naive approach to this question would be to generate all the possible pairs, then filter it for those whose sums are greater than zero. However, this does not fit the time complexity of the problem. For simplicity, we can employ the `combinations` method from the `itertools` library. This generates all possible combinations from a list, in our case pairs (n=2).
+A naive approach to this question would be to generate all the possible pairs, then filter it for those whose sums are greater than zero. For simplicity, we can employ the `combinations` method from the `itertools` library. This generates all possible combinations from a list, in our case pairs (n=2).
 
 ```python
 from itertools import combinations 
@@ -33,7 +35,7 @@ class Solution:
         return len(valid)
 ```
 
-However, this solution does not meet the time constraints for the competition. Our answer must have a complexity of `O(N * Log(N))`. This simple approach we have devised may be easy on the eyes, but it is not efficient computationally. We must optimize our code, to meet the competition requirements.
+However, this solution does not meet the time constraints for the competition. Our answer must have a complexity of `O(N * Log(N))`. This simple approach we have devised may be easy on the eyes, but it is not efficient computationally. We must optimize our code.
 
 ## Optimized Solution
 
