@@ -49,7 +49,7 @@ A and B consists of lowercase and uppercase letters of english alphabet only.
 
 Here is the solution.
 
-```
+```Python
 class Solution:
     def transfigure(self, a, b): 
         if (len(a) != len(b)):
