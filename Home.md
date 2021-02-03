@@ -1,8 +1,8 @@
 # 30 Days of Code
 
 ## Write ups
-- [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-7) - Valid Pairs
-- [Day 8](https://github.com/woodRock/curly-happiness/wiki/Day-8) - Candy Dam
+- [Day 7](https://github.com/woodRock/curly-happiness/wiki/Day-07) - Valid Pairs
+- [Day 8](https://github.com/woodRock/curly-happiness/wiki/Day-08) - Candy Dam
 - [Day 9](https://github.com/woodRock/curly-happiness/wiki/Day-09) - Transfiguration
 
 ## Overview
