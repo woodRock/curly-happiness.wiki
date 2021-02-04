@@ -45,3 +45,9 @@ class Solution:
             return -1
         return r
 ```
+
+`A` is a string. `B` another string which may contain a sequence of repeated `A`. In the first condition, we check to see if `B` is a substring of `A`, (i.e, A='aa', b='a'). In this case, only one repetition is needed since `B` is part of `A` already.
+
+We recreate a sequence of `A` of length `l`. This is the length of `A` plus the length of `B`. This is because `B` is not guaranteed to contain only complete sequences (i.e., A="abcd", B="cdabcd"). Creating a sequence of this extra length, allows us to ensure these scenarios are covered. Each iteration of the loop we add another `A` to the sequence, and increase `r`, our repetitions counter. This loop stops if `B` is found as a substring of `A`, or if we exceed the length `l`.
+
+The last condition checks if `B` is a substring of the sequence we have recreated. If this check fails, then we know that regardless of the number of repetitions, `B` will never be a sequence of repeated `A`. Otherwise, we return `r`, the number of repetitions.
