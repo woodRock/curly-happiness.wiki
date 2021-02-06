@@ -1,4 +1,4 @@
-# Compress
+# Secret Cipher
 
 This article describes the question from Day 11 of the [30 Days of Code](https://practice.geeksforgeeks.org/courses/30-days-of-code) competition hosted by [Geeks for Geeks](https://www.geeksforgeeks.org/).
 
