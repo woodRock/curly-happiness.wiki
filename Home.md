@@ -5,6 +5,7 @@
 - [Day 8](https://github.com/woodRock/curly-happiness/wiki/Day-08) - Candy Dam
 - [Day 9](https://github.com/woodRock/curly-happiness/wiki/Day-09) - Transfiguration
 - [Day 10](https://github.com/woodRock/curly-happiness/wiki/Day-10) - Repeated String
+- [Day 11](https://github.com/woodRock/curly-happiness/wiki/Day-11) - Compress
 - [Day 12](https://github.com/woodRock/curly-happiness/wiki/Day-12) - Bit Difference
 
 ## Overview
