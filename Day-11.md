@@ -4,7 +4,7 @@ This article describes the question from Day 11 of the [30 Days of Code](https:/
 
 ## Question
 
-Geek wants to send an encrypted message in the form of a string **S** to his friend Keeg along with instructions on how to decipher the message. To decipher the message, his friend needs to iterate over the message string from left to right, if he find a '\*', he must remove and add all the letters read so far to the string. He must keep on doing this till he gets rid of all the '\*'.
+Geek wants to send an encrypted message in the form of a string **S** to his friend Keeg along with instructions on how to decipher the message. To decipher the message, his friend needs to iterate over the message string from left to right, if he finds a '\*', he must remove and add all the letters read so far to the string. He must keep on doing this till he gets rid of all the '\*'.
 
 Can you help Geek encrypt his message string **S**?
 
@@ -25,7 +25,7 @@ Explanation: The string can be encrypted in 2 ways: "z*z*z" and "z**zzz". Out of
 
 Your task:
 
-You don't need to read input or print anything. Complete the function **secretCipher()** which takes the message string **S** as a input parameter and returns the shortest possible encrypted string.
+You don't need to read input or print anything. Complete the function **secretCipher()** which takes the message string **S** as an input parameter and returns the shortest possible encrypted string.
 
 Expected Time Complexity: O(N)
 Expected Auxillary Space: O(N)
@@ -63,6 +63,6 @@ class Solution:
 
 The first loop in this code generates the Longest Suffix Prefix (LSP) for the input string. In our case, since we are looking for repetition the suffix and prefix are the same. We use this array `v` to work out the compression of the string later.
 
-The while loop iterates over the LSP backwards. We start from the final index position `n - 1`. If `i` is an odd number, it is possible we have an equal suffix and prefix. So we check for this condition. If so, we append an asterisk '\*', and half the `i` pointer then add 1. Otherwise, we can just append the current character to our answer `s`.
+The while loop iterates over the LSP backwards. We start from the final index position `n - 1`. If `i` is an odd number, we may have an equal suffix and prefix. So we check for this condition. If so, we append an asterisk '\*', and half the `i` pointer then add 1. Otherwise, we can just append the current character to our answer `s`.
 
 If it is an even number, it is not possible to have a matching suffix and prefix, since they would be of different lengths. So we just append the current character to `s`. Each iteration of the loop we decrement our counter `i` by one regardless. Lastly, we return the compressed string `r`. Since we constructed it from end to start, we must reverse the string `r`, then return it.
