@@ -61,4 +61,8 @@ class Solution:
         return r[::-1]
 ```
 
-Longest Suffix Prefix
+The first loop in this code generates the Longest Suffix Prefix (LSP) for the input string. In our case, since we are looking for repetition the suffix and prefix are the same. We use this array `v` to work out the compression of the string later.
+
+The while loop iterates over the LSP backwards. We start from the final index position `n - 1`. If `i` is an odd number, it is possible we have an equal suffix and prefix. So we check for this condition. If so, we append an asterisk '\*', and half the `i` pointer then add 1. Otherwise, we can just append the current character to our answer `s`.
+
+If it is an even number, it is not possible to have a matching suffix and prefix, since they would be of different lengths. So we just append the current character to `s`. Each iteration of the loop we decrement our counter `i` by one regardless. Lastly, we return the compressed string `r`. Since we constructed it from end to start, we must reverse the string `r`, then return it.
