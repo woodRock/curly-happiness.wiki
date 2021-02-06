@@ -52,8 +52,7 @@ class Solution:
             if i % 2:
                 if v[i] >= (i+1)/2 and (i+1)%(2*(i+1-v[i])) == 0:
                     r += ('*')
-                    i = i // 2
-                    i += 1
+                    i = i // 2 + 1
                 else:
                     r += s[i]
             else:
