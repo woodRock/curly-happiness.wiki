@@ -60,3 +60,5 @@ class Solution:
             i -= 1
         return r[::-1]
 ```
+
+Longest Suffix Prefix
