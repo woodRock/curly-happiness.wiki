@@ -7,6 +7,7 @@
 - [Day 10](https://github.com/woodRock/curly-happiness/wiki/Day-10) - Repeated String
 - [Day 11](https://github.com/woodRock/curly-happiness/wiki/Day-11) - Secret Cipher
 - [Day 12](https://github.com/woodRock/curly-happiness/wiki/Day-12) - Bit Difference
+- [Day 13](https://github.com/woodRock/curly-happiness/wiki/Day-13) - Check Tree Traversal
 
 ## Overview
 
