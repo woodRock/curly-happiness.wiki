@@ -8,6 +8,7 @@
 - [Day 11](https://github.com/woodRock/curly-happiness/wiki/Day-11) - Secret Cipher
 - [Day 12](https://github.com/woodRock/curly-happiness/wiki/Day-12) - Bit Difference
 - [Day 13](https://github.com/woodRock/curly-happiness/wiki/Day-13) - Check Tree Traversal
+- [Day 14](https://github.com/woodRock/curly-happiness/wiki/Day-14) - Ruling Pair
 
 ## Overview
 
