@@ -1,6 +1,6 @@
 # Restrictive Candy Crush
 
-This article describes the question from Day 14 of the [30 Days of Code](https://practice.geeksforgeeks.org/courses/30-days-of-code) competition hosted by [Geeks for Geeks](https://www.geeksforgeeks.org/).
+This article describes the question from Day 16 of the [30 Days of Code](https://practice.geeksforgeeks.org/courses/30-days-of-code) competition hosted by [Geeks for Geeks](https://www.geeksforgeeks.org/).
 
 ## Question
 
@@ -53,3 +53,9 @@ class Solution:
             s = r
         return s
 ```
+
+First, we import `re`. This library allows us to perform [regular expression](https://en.wikipedia.org/wiki/Regular_expression) operations. The one we rely on here is `sub`. This substitutes each occurrence of an existing pattern with another string. The regular expression pattern `regex` will substitute any adjacent elements that are equal (i.e, 'ee') with an empty string (i.e., ''). This is effectively removing them from the string.
+
+We repeat this process as many times as it is physically possible. This is until the length of the string does not change after a substitution. That is the break condition of our loop. We assign the previous value of `r` to `s`, and compute the next substitution and store that value in `r`. This way we have a reference to the string before and after substitution. 
+
+Our loop has a break condition so that it does not perform excess computations. Once the string is no longer being modified, there is no point continuing to iterate through the loop. Finally, once the loop has been exhausted, we return s. The string after the maximum number of concatenations has been performed. 
