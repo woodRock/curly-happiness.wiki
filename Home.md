@@ -10,6 +10,7 @@
 - [Day 13](https://github.com/woodRock/curly-happiness/wiki/Day-13) - Check Tree Traversal
 - [Day 14](https://github.com/woodRock/curly-happiness/wiki/Day-14) - Ruling Pair
 - [Day 16](https://github.com/woodRock/curly-happiness/wiki/Day-16) - Restrictive Candy Crush
+- [Day 17](https://github.com/woodRock/curly-happiness/wiki/Day-17) - Help Classmates
 
 ## Overview
 
