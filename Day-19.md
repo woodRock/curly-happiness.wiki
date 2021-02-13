@@ -47,26 +47,24 @@ Constraints:
 ## Solution
 
 ```Python
-from queue import Queue
-
 class Solution: 
     def candies(self,m,n): 
         x = (m * n) - m - n
         s = set()
-        q = Queue(maxsize = 0)
-        q.put(x)
+        q = []
+        q.append(x)
         s.add(x)
         c = 0
-        while q.qsize() > 0:
-            curr = q.get()
+        while len(q) > 0:
+            curr = q.pop()
             c += 1
             k = curr - m
             if k > 0 and k not in s:
-                q.put(k)
+                q.append(k)
                 s.add(k)
             k = curr - n
             if k > 0 and k not in s:
-                q.put(k)
+                q.append(k)
                 s.add(k)
         return c
 ```
