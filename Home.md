@@ -13,6 +13,7 @@
 - [Day 17](https://github.com/woodRock/curly-happiness/wiki/Day-17) - Help Classmates
 - [Day 18](https://github.com/woodRock/curly-happiness/wiki/Day-18) - 132 Geek Buildings
 - [Day 19](https://github.com/woodRock/curly-happiness/wiki/Day-19) - Restricted Pacman
+- [Day 20](https://github.com/woodRock/curly-happiness/wiki/Day-20) - Valentine Sum
 
 ## Overview
 
